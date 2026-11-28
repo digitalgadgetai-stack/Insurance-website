@@ -121,6 +121,8 @@ export function buildStandaloneHtml(): string {
     .font-mono { font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; }
     .ad-slot { background: #F8FAFC; border: 1px dashed #CBD5E1; }
   </style>
+  <!-- Adsterra Popunder (ID: 32529871) -->
+  <script data-cfasync="false" src="https://abscloud.org/1/259ab7bb48140612b362a0edc2997339"></script>
 </head>
 <body class="antialiased pb-16 md:pb-0">
   <!-- 3-Zone Top Navigation Bar -->
@@ -146,6 +148,25 @@ export function buildStandaloneHtml(): string {
 
   <!-- Hero Section -->
   <main id="top">
+    <!-- AD UNIT 1: ABOVE-THE-FOLD 320x50 BANNER (Immediately visible under Navbar) -->
+    <section aria-label="Advertisement" class="bg-slate-950 border-b border-slate-800 py-2.5">
+      <div class="max-w-7xl mx-auto px-3 flex flex-col items-center">
+        <p class="text-[10px] text-slate-400 mb-1">Sponsored</p>
+        <div class="flex justify-center overflow-hidden">
+          <script>
+            atOptions = {
+              'key' : '26ffce7194597d4c8f8e38fdb660b69b',
+              'format' : 'iframe',
+              'height' : 50,
+              'width' : 320,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bauval.org/22/26ffce7194597d4c8f8e38fdb660b69b"></script>
+        </div>
+      </div>
+    </section>
+
     <section class="bg-[#0B162C] text-white py-12 md:py-16">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
@@ -243,17 +264,13 @@ export function buildStandaloneHtml(): string {
       </div>
     </section>
 
-    <!-- AD SLOT 1: TOP RESPONSIVE LEADERBOARD (CLS-SAFE 728x90 / 320x100) -->
+    <!-- AD UNIT 2: HIGH-VISIBILITY NATIVE BANNER (Immediately below Hero) -->
     <section aria-label="Advertisement" class="py-5 bg-slate-50 border-b border-slate-200">
-      <div class="max-w-[728px] mx-auto px-4">
-        <p class="text-[11px] text-slate-400 mb-1">Advertisement</p>
-        <!-- PASTE GOOGLE ADSENSE LEADERBOARD CODE HERE:
-        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
-        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="horizontal" data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-        -->
-        <div class="ad-slot rounded-xl min-h-[90px] flex items-center justify-center px-4 text-center text-xs text-slate-500">
-          Responsive Leaderboard Ad Slot (728×90 Desktop / 320×100 Mobile — CLS-Safe)
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p class="text-[11px] text-slate-400 mb-1.5">Advertisement · Featured Recommendations</p>
+        <div class="rounded-xl border border-slate-200 bg-white p-3 sm:p-4 min-h-[110px] flex items-center justify-center">
+          <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/776b36b9eec0c842694d5fb28804db4a"></script>
+          <div id="container-776b36b9eec0c842694d5fb28804db4a" class="w-full"></div>
         </div>
       </div>
     </section>
@@ -278,13 +295,21 @@ export function buildStandaloneHtml(): string {
       </div>
     </section>
 
-    <!-- AD SLOT 2: MID-PAGE IN-FEED DISPLAY AD -->
+    <!-- AD UNIT 3: MID-PAGE 468x60 BANNER (Between Plans & Calculator) -->
     <section aria-label="Advertisement" class="py-5 bg-slate-50 border-y border-slate-200">
-      <div class="max-w-5xl mx-auto px-4">
-        <p class="text-[11px] text-slate-400 mb-1">Advertisement</p>
-        <!-- PASTE GOOGLE ADSENSE IN-ARTICLE / FLUID DISPLAY CODE HERE -->
-        <div class="ad-slot rounded-xl min-h-[120px] flex items-center justify-center px-4 text-center text-xs text-slate-500">
-          Mid-Page Responsive In-Feed Display Ad Slot (Fluid / 970×90 / 300×250 — CLS-Safe)
+      <div class="max-w-5xl mx-auto px-4 flex flex-col items-center">
+        <p class="text-[11px] text-slate-400 mb-1.5">Advertisement</p>
+        <div class="w-full max-w-[468px] overflow-x-auto flex justify-center">
+          <script>
+            atOptions = {
+              'key' : '5585932eaf73d9f61e70961d3ce546a1',
+              'format' : 'iframe',
+              'height' : 60,
+              'width' : 468,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bauval.org/22/5585932eaf73d9f61e70961d3ce546a1"></script>
         </div>
       </div>
     </section>
@@ -364,6 +389,25 @@ export function buildStandaloneHtml(): string {
       </div>
     </section>
 
+    <!-- AD UNIT 4: POST-CALCULATOR 728x90 LEADERBOARD -->
+    <section aria-label="Advertisement" class="py-5 bg-slate-50 border-y border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 flex flex-col items-center">
+        <p class="text-[11px] text-slate-400 mb-1.5">Advertisement</p>
+        <div class="w-full max-w-[728px] overflow-x-auto flex justify-center">
+          <script>
+            atOptions = {
+              'key' : '0ec0bda9d2e9a12e1082fcc181388114',
+              'format' : 'iframe',
+              'height' : 90,
+              'width' : 728,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bauval.org/22/0ec0bda9d2e9a12e1082fcc181388114"></script>
+        </div>
+      </div>
+    </section>
+
     <!-- Comparison Matrix & IRDAI CSR Benchmarks -->
     <section id="compare" class="py-16 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -391,20 +435,25 @@ export function buildStandaloneHtml(): string {
       </div>
     </section>
 
-    <!-- 2026 Buyer's Guides + AD SLOT 3 Native Card -->
+    <!-- 2026 Buyer's Guides + AD SLOT 3 (300x250 Medium Rectangle) -->
     <section id="guides" class="py-16 bg-slate-50 border-t border-slate-200">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-slate-900 mb-8">2026 Research &amp; Buyer's Guides</h2>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           ${guidesHtml}
-          <!-- AD SLOT 3: NATIVE IN-FEED SPONSORED CARD -->
-          <aside aria-label="Advertisement" class="ad-slot rounded-2xl p-6 flex flex-col justify-between min-h-[260px]">
-            <div>
-              <p class="text-[11px] font-semibold text-slate-500">Advertisement · Sponsored</p>
-              <h3 class="font-heading font-bold text-sm text-slate-900 mt-3">Native In-Feed Sponsored Card Unit</h3>
-              <p class="text-xs text-slate-600 mt-2 leading-relaxed">Drop Google AdSense Fluid In-Feed or direct BFSI partner banner code here with 0.00 CLS.</p>
-            </div>
-            <p class="text-[11px] text-slate-400 mt-4">data-ad-format="fluid"</p>
+          <!-- AD SLOT 3: 300x250 MEDIUM RECTANGLE -->
+          <aside aria-label="Advertisement" class="rounded-2xl border border-slate-200 bg-white p-4 flex flex-col items-center justify-center min-h-[290px]">
+            <p class="text-[11px] text-slate-400 mb-2">Advertisement</p>
+            <script>
+              atOptions = {
+                'key' : 'b20d3483f794a22abfcc8f1bb14de6c8',
+                'format' : 'iframe',
+                'height' : 250,
+                'width' : 300,
+                'params' : {}
+              };
+            </script>
+            <script data-cfasync="false" src="https://bauval.org/22/b20d3483f794a22abfcc8f1bb14de6c8"></script>
           </aside>
         </div>
       </div>
@@ -418,22 +467,43 @@ export function buildStandaloneHtml(): string {
       </div>
     </section>
 
-    <!-- FAQs -->
+    <!-- FAQs + 160x600 & 160x300 Vertical Banners (Visible on Desktop & Mobile) -->
     <section id="faq" class="py-16 bg-slate-50">
-      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-slate-900 mb-8">Frequently Asked Questions (2026)</h2>
-        <div class="space-y-3">${faqHtml}</div>
-      </div>
-    </section>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col xl:flex-row items-center xl:items-start justify-center gap-8">
+        <!-- Left Skyscraper 160x600 -->
+        <aside aria-label="Advertisement" class="order-2 xl:order-1 flex flex-col items-center shrink-0 w-[170px]">
+          <p class="text-[10px] text-slate-400 mb-1.5">Advertisement</p>
+          <script>
+            atOptions = {
+              'key' : 'fa81d15f7691a6303f7e7581ac293fbd',
+              'format' : 'iframe',
+              'height' : 600,
+              'width' : 160,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bauval.org/22/fa81d15f7691a6303f7e7581ac293fbd"></script>
+        </aside>
 
-    <!-- AD SLOT 4: PRE-FOOTER MULTIPLEX CONTAINER -->
-    <section aria-label="Advertisement" class="py-6 bg-white border-t border-slate-200">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <p class="text-[11px] text-slate-400 mb-1">Advertisement · Multiplex Recommendations</p>
-        <!-- PASTE GOOGLE ADSENSE MULTIPLEX (data-ad-format="autorelaxed") CODE HERE -->
-        <div class="ad-slot rounded-2xl min-h-[160px] flex items-center justify-center px-4 text-center text-xs text-slate-500">
-          Pre-Footer Multiplex Ad Container (autorelaxed — CLS-Safe)
+        <div class="order-1 xl:order-2 flex-1 w-full max-w-4xl min-w-0">
+          <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-slate-900 mb-8">Frequently Asked Questions (2026)</h2>
+          <div class="space-y-3">${faqHtml}</div>
         </div>
+
+        <!-- Right Vertical Banner 160x300 -->
+        <aside aria-label="Advertisement" class="order-3 flex flex-col items-center shrink-0 w-[170px]">
+          <p class="text-[10px] text-slate-400 mb-1.5">Advertisement</p>
+          <script>
+            atOptions = {
+              'key' : 'cb24b49de4cb0f7aab13e33c4121e02e',
+              'format' : 'iframe',
+              'height' : 300,
+              'width' : 160,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bauval.org/22/cb24b49de4cb0f7aab13e33c4121e02e"></script>
+        </aside>
       </div>
     </section>
   </main>
@@ -480,6 +550,9 @@ export function buildStandaloneHtml(): string {
       </div>
     </div>
   </div>
+
+  <!-- Adsterra Social Bar (ID: 32529870) -->
+  <script data-cfasync="false" src="https://bauval.org/14/bdc4844ca0e5ad0fb280e542d8a5ba7f"></script>
 
   <script>
     const PLANS = ${plansJson};

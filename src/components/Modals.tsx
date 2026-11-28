@@ -164,15 +164,15 @@ export default function Modals({
     }
   };
 
-  const ADSENSE_SNIPPET = `<!-- Google AdSense Responsive Unit (CLS-Safe) -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
-     data-ad-slot="1234567890"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>`;
+  const INTEGRATED_AD_SUMMARY = `Active Integrated Ad Units (Live in App & Standalone HTML):
+1. Desktop Leaderboard (728x90)   -> bauval.org/22/0ec0bda9d2e9a12e1082fcc181388114
+2. Mobile Banner (320x50)         -> bauval.org/22/26ffce7194597d4c8f8e38fdb660b69b
+3. Mid-Page Banner (468x60)       -> bauval.org/22/5585932eaf73d9f61e70961d3ce546a1
+4. Medium Rectangle (300x250)     -> bauval.org/22/b20d3483f794a22abfcc8f1bb14de6c8
+5. Left Skyscraper (160x600)      -> bauval.org/22/fa81d15f7691a6303f7e7581ac293fbd
+6. Right Vertical (160x300)       -> bauval.org/22/cb24b49de4cb0f7aab13e33c4121e02e
+7. Pre-Footer Native Banner       -> bauval.org/21/776b36b9eec0c842694d5fb28804db4a
+8. Global Network Scripts         -> abscloud.org/1/... & bauval.org/14/...`;
 
   return (
     <>
@@ -655,18 +655,18 @@ export default function Modals({
               {(infoModal === 'ads' || infoModal === 'export') && (
                 <>
                   <p>
-                    This landing page includes <strong>4 CLS-safe Advertisement placements</strong> (Top Responsive Leaderboard, Mid-Page In-Feed Display, Native Guide Card, and Pre-Footer Multiplex) designed for Google AdSense, Google Ad Manager, or direct BFSI sponsorships.
+                    All of your ad units (<strong>728×90 Leaderboard, 320×50 Mobile Banner, 468×60 Mid-Page Banner, 300×250 Medium Rectangle, 160×600 &amp; 160×300 Skyscrapers, Pre-Footer Native Banner, and Global Network Scripts</strong>) are live on this site and pre-embedded inside the downloadable standalone HTML file.
                   </p>
 
                   <div className="rounded-xl bg-slate-950 text-slate-200 p-4 overflow-x-auto">
                     <pre className="font-mono-num text-[11px] leading-relaxed whitespace-pre">
-                      {ADSENSE_SNIPPET}
+                      {INTEGRATED_AD_SUMMARY}
                     </pre>
                   </div>
 
                   <div className="pt-2 space-y-2.5">
                     <p className="text-xs font-semibold text-slate-900">
-                      Export Complete Standalone HTML File (Single-File HTML5 + Tailwind + JS Calculator + 4 Ad Slots):
+                      Export Complete Standalone HTML File (Single-File HTML5 + Live Ad Scripts + Calculator):
                     </p>
                     <div className="flex flex-col sm:flex-row gap-3">
                       <button

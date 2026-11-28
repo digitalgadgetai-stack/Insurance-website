@@ -114,8 +114,8 @@ export default function GuidesAndClaims({
               </article>
             ))}
 
-            {/* AD SLOT 3: Native In-Feed Sponsored Card */}
-            <AdSlot variant="native-card" onOpenAdSpecs={onOpenAdSpecs} />
+            {/* AD UNIT 5: 300x250 Medium Rectangle */}
+            <AdSlot variant="rect-300" onOpenAdSpecs={onOpenAdSpecs} />
           </div>
         </div>
       </section>
@@ -197,51 +197,66 @@ export default function GuidesAndClaims({
         </div>
       </section>
 
-      {/* Interactive 2026 FAQ Accordion */}
+      {/* Interactive 2026 FAQ Accordion + 160x600 & 160x300 Vertical Banners (Visible on Desktop & Mobile) */}
       <section id="faq" className="py-14 md:py-20 bg-slate-50 border-t border-slate-200">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="mb-10">
-            <p className="text-xs sm:text-sm font-semibold text-blue-700">
-              2026 Regulatory Answers
-            </p>
-            <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mt-1.5">
-              Frequently asked questions
-            </h2>
-            <p className="text-slate-600 text-sm sm:text-base mt-2">
-              Clear answers on 0% GST, IRDAI Cashless Everywhere, Bima Sugam, 3-year PED waiting periods, and tax deductions.
-            </p>
-          </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col xl:flex-row items-center xl:items-start justify-center gap-8">
+            {/* Left Skyscraper 160x600 (Left Rail on Desktop, Visible below FAQ on Mobile/Tablet) */}
+            <div className="order-2 xl:order-1 shrink-0">
+              <AdSlot variant="skyscraper-600" onOpenAdSpecs={onOpenAdSpecs} />
+            </div>
 
-          <div className="space-y-3">
-            {FAQ_ITEMS.map((faq) => {
-              const isOpen = openFaqId === faq.id;
-              return (
-                <div
-                  key={faq.id}
-                  className="rounded-xl border border-slate-200 bg-white overflow-hidden"
-                >
-                  <button
-                    type="button"
-                    aria-expanded={isOpen}
-                    onClick={() => setOpenFaqId(isOpen ? '' : faq.id)}
-                    className="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-semibold text-sm sm:text-base text-slate-900 hover:text-blue-700 transition-colors min-h-[54px] cursor-pointer"
-                  >
-                    <span>{faq.question}</span>
-                    <ChevronDown
-                      className={`w-4 h-4 text-slate-400 shrink-0 transition-transform duration-200 ${
-                        isOpen ? 'rotate-180 text-blue-700' : ''
-                      }`}
-                      aria-hidden="true"
-                    />
-                  </button>
-                  {isOpen && (
-                    <div className="px-5 sm:px-6 pb-5 pt-3 border-t border-slate-100 text-sm text-slate-600 leading-relaxed">
-                      {faq.answer}
+            {/* Main FAQ Column */}
+            <div className="order-1 xl:order-2 flex-1 w-full max-w-4xl min-w-0">
+              <div className="mb-10">
+                <p className="text-xs sm:text-sm font-semibold text-blue-700">
+                  2026 Regulatory Answers
+                </p>
+                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mt-1.5">
+                  Frequently asked questions
+                </h2>
+                <p className="text-slate-600 text-sm sm:text-base mt-2">
+                  Clear answers on 0% GST, IRDAI Cashless Everywhere, Bima Sugam, 3-year PED waiting periods, and tax deductions.
+                </p>
+              </div>
+
+              <div className="space-y-3">
+                {FAQ_ITEMS.map((faq) => {
+                  const isOpen = openFaqId === faq.id;
+                  return (
+                    <div
+                      key={faq.id}
+                      className="rounded-xl border border-slate-200 bg-white overflow-hidden"
+                    >
+                      <button
+                        type="button"
+                        aria-expanded={isOpen}
+                        onClick={() => setOpenFaqId(isOpen ? '' : faq.id)}
+                        className="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-semibold text-sm sm:text-base text-slate-900 hover:text-blue-700 transition-colors min-h-[54px] cursor-pointer"
+                      >
+                        <span>{faq.question}</span>
+                        <ChevronDown
+                          className={`w-4 h-4 text-slate-400 shrink-0 transition-transform duration-200 ${
+                            isOpen ? 'rotate-180 text-blue-700' : ''
+                          }`}
+                          aria-hidden="true"
+                        />
+                      </button>
+                      {isOpen && (
+                        <div className="px-5 sm:px-6 pb-5 pt-3 border-t border-slate-100 text-sm text-slate-600 leading-relaxed">
+                          {faq.answer}
+                        </div>
+                      )}
                     </div>
-                  )}
-                </div>
-              );
-            })}
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Right Vertical Banner 160x300 (Right Rail on Desktop, Visible below FAQ on Mobile/Tablet) */}
+            <div className="order-3 shrink-0">
+              <AdSlot variant="skyscraper-300" onOpenAdSpecs={onOpenAdSpecs} />
+            </div>
           </div>
         </div>
       </section>

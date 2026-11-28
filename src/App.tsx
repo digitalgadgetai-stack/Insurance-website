@@ -65,14 +65,17 @@ export default function App() {
       />
 
       <main className="flex-1">
+        {/* AD UNIT 1: Above-the-Fold 320x50 Banner (Immediately visible under Navbar) */}
+        <AdSlot variant="top-hero-bar" onOpenAdSpecs={() => setInfoModal('ads')} />
+
         {/* 1. Hero Section + Live 2026 Quick Quote Widget + IRDAI Proof Strip */}
         <HeroSection
           onOpenQuote={(opts) => setQuoteContext(opts)}
           onBrowseCategory={jumpToCategory}
         />
 
-        {/* AD SLOT 1: Top Responsive Leaderboard (728x90 Desktop / 320x100 Mobile) */}
-        <AdSlot variant="leaderboard" onOpenAdSpecs={() => setInfoModal('ads')} />
+        {/* AD UNIT 2: High-Visibility Native Banner (Right below Hero, above Trending Plans) */}
+        <AdSlot variant="native-banner" onOpenAdSpecs={() => setInfoModal('ads')} />
 
         {/* 2. 2026 Trending Insurance Plans Grid with Category Filters */}
         <TrendingPlans
@@ -82,23 +85,23 @@ export default function App() {
           onRequestQuote={openQuoteFromPlan}
         />
 
-        {/* AD SLOT 2: Mid-Page In-Feed Responsive Display Banner */}
-        <AdSlot variant="in-feed" onOpenAdSpecs={() => setInfoModal('ads')} />
+        {/* AD UNIT 3: Mid-Page 468x60 Banner (Between Trending Plans & Calculator) */}
+        <AdSlot variant="banner-468" onOpenAdSpecs={() => setInfoModal('ads')} />
 
         {/* 3. Real-Time 2026 Premium, 0% GST Relief & Sec 80C/80D Calculator */}
         <PremiumCalculator onLockQuote={(opts) => setQuoteContext(opts)} />
 
+        {/* AD UNIT 4: Post-Calculator 728x90 Leaderboard (Auto-scales cleanly on Mobile & Desktop) */}
+        <AdSlot variant="leaderboard-728" onOpenAdSpecs={() => setInfoModal('ads')} />
+
         {/* 4. Side-by-Side 2026 Matrix & Verified IRDAI CSR Benchmarks */}
         <ComparisonMatrix onOpenQuote={(opts) => setQuoteContext(opts)} />
 
-        {/* 5. 2026 Research Guides (+ Native Ad Slot 3), Claim Concierge, Proof & FAQs */}
+        {/* 5. 2026 Research Guides (+ 300x250 Rect Ad), Claim Concierge, Proof & FAQs (+ 160x600 & 160x300 Rails) */}
         <GuidesAndClaims
           onOpenGuide={(guide) => setSelectedGuide(guide)}
           onOpenAdSpecs={() => setInfoModal('ads')}
         />
-
-        {/* AD SLOT 4: Pre-Footer Multiplex Container */}
-        <AdSlot variant="multiplex" onOpenAdSpecs={() => setInfoModal('ads')} />
       </main>
 
       <Footer
