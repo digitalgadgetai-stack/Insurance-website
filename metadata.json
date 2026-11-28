@@ -1,0 +1,6 @@
+{
+  "name": "SurakshaPrime — India Insurance Landing Page 2026",
+  "description": "Production-ready, responsive, ad-compliant Indian insurance comparison landing page featuring 2026 IRDAI reforms (0% GST on retail health & term, Cashless Everywhere, Bima Sugam), interactive premium & tax calculator, verified CSR benchmarks, and standalone HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
